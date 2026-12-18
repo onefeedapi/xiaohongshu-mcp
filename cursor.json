@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "xiaohongshu-mcp": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/xiaohongshu-mcp/server.mjs"
+      ]
+    }
+  }
+}
