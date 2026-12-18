@@ -2,6 +2,25 @@
 
 OneFeedAPI · Search by query. Choose one public note URL for note or comments. Pass the next cursor with the original input to fetch another page. No browser cookies required.
 
+## 小红书选题调研 · RedNote research brief
+
+可复制给助手的任务说明
+
+> 先用 inspect 核对参数和价格。等我确认后，按最新排序搜一页露营装备笔记，只列标题和来源。等我选定一篇再取一页一级评论。按问题归类并标明样本数，不输出用户名，也不要自动翻页。
+
+Review one page of recent notes before choosing a comment thread. Quote the sample size, link to the source and omit personal identifiers.
+
+API 参数示例 · Example parameters for `xiaohongshu.notes.search`
+
+```json
+{
+  "query": "露营装备",
+  "sort": "latest"
+}
+```
+
+[操作说明 · Guide](https://onefeedapi.com/zh/workflows/claude-remote-mcp-xiaohongshu/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=readme)
+
 ## 本地启动 · Node.js 22+
 
 ```sh
