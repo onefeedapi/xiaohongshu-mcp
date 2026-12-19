@@ -47,3 +47,9 @@ Only inspect is free. For live calls set ONEFEED_API_KEY through the client secr
 Cursor is optional. For inspect pass only operation, e.g. search.
 
 [Setup](https://onefeedapi.com/mcp/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp) · [中文控制台](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp)
+
+**[Claude 读取小红书评论](https://onefeedapi.com/zh/workflows/claude-remote-mcp-xiaohongshu/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=field_note)**
+
+只需读取指定笔记时直接提供公开链接，要求助手先检查 comments 工具，再确认是否读取一页。
+
+With a known note link, inspect comments directly and skip the search step.
