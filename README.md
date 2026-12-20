@@ -1,4 +1,18 @@
-# 小红书搜索、笔记与评论 · Xiaohongshu / RedNote MCP
+# 小红书 MCP 搜索笔记、阅读详情和评论 · Search RedNote notes and read comments over MCP
+
+[中文教程](README.zh-CN.md) · [English guide](README.en.md)
+
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=readme_en)
+
+先搜索一页并展示标题与链接。选定笔记后，再按需要读取详情或一级评论。若只需要读者问题，就省去详情请求。下一页沿用同一笔记和排序。
+
+Ask for titles and links from one search page. Choose one note, then fetch either details or top-level comments. Skip the detail call when the task only needs reader questions. Keep the same note and ordering when paging.
+
+| 中文接口文档 | API reference |
+|---|---|
+| [小红书笔记搜索](https://onefeedapi.com/zh/apis/xiaohongshu/notes/search/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=reference_zh) | [Xiaohongshu note search](https://onefeedapi.com/apis/xiaohongshu/notes/search/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=reference_en) |
+| [小红书笔记详情](https://onefeedapi.com/zh/apis/xiaohongshu/notes/get/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=reference_zh) | [Xiaohongshu note detail](https://onefeedapi.com/apis/xiaohongshu/notes/get/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=reference_en) |
+| [小红书笔记评论](https://onefeedapi.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=reference_zh) | [Xiaohongshu note comments](https://onefeedapi.com/apis/xiaohongshu/notes/comments/list/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=reference_en) |
 
 OneFeedAPI · Search by query. Choose one public note URL for note or comments. Pass the next cursor with the original input to fetch another page. No browser cookies required.
 
