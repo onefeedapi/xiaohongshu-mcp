@@ -50,7 +50,7 @@ The server waits for MCP stdio input. Stop with Ctrl+C. Merge the entry in claud
 
 > 先查询 search 的价格。经我确认后查一页咖啡笔记，选定一篇再查一级评论，不输出作者个人信息。
 
-Only inspect is free. For live calls set ONEFEED_API_KEY through the client secret manager. Approve a positive max_price USD string for each request. No automatic pagination or retry. Empty pages and some failures can be billed. Never paste credentials into prompts. Tests use mocks.
+Only inspect is free. For live calls set ONEFEED_API_KEY through the client secret manager. Approve a positive max_price USD string for each request. No automatic pagination or retry. Successful empty pages may use credits. Failed requests are free. Never paste credentials into prompts. Tests use mocks.
 
 | Tool | Capability | Inputs besides max_price |
 |---|---|---|
