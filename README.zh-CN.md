@@ -4,6 +4,20 @@
 
 先搜索一页并展示标题与链接。选定笔记后，再按需要读取详情或一级评论。若只需要读者问题，就省去详情请求。下一页沿用同一笔记和排序。
 
+<!-- task-install -->
+
+## 逐图保留文字出处
+
+[查看技能说明](https://github.com/onefeedapi/skills/tree/main/rednote-image-ocr)
+
+```sh
+npx skills add onefeedapi/skills --skill rednote-image-ocr
+```
+
+仅整理已提取的文字。图 1 写原价 99，图 2 写会员价 79，图 3 无文字。逐图保留出处和适用条件。
+
+<!-- /task-install -->
+
 ## 示例与结果核对
 
 在仓库根目录运行。

@@ -16,6 +16,22 @@ Ask for titles and links from one search page. Choose one note, then fetch eithe
 
 OneFeedAPI · Search by query. Choose one public note URL for note or comments. Pass the next cursor with the original input to fetch another page. No browser cookies required.
 
+<!-- task-install -->
+
+## 逐图保留文字出处 · Preserve image references
+
+[查看技能说明 · Review instructions](https://github.com/onefeedapi/skills/tree/main/rednote-image-ocr)
+
+```sh
+npx skills add onefeedapi/skills --skill rednote-image-ocr
+```
+
+仅整理已提取的文字。图 1 写原价 99，图 2 写会员价 79，图 3 无文字。逐图保留出处和适用条件。
+
+Use saved OCR text. Image 1 says 99, image 2 says 79 for members and image 3 has no text. Preserve each image number and the membership condition.
+
+<!-- /task-install -->
+
 ## 小红书选题调研 · RedNote research brief
 
 可复制给助手的任务说明
