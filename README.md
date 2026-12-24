@@ -2,7 +2,7 @@
 
 [中文教程](README.zh-CN.md) · [English guide](README.en.md)
 
-[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=readme_en)
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=readme_zh&capability=xiaohongshu.notes.search) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=readme_en&capability=xiaohongshu.notes.search) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=readme_en)
 
 先搜索一页并展示标题与链接。选定笔记后，再按需要读取详情或一级评论。若只需要读者问题，就省去详情请求。下一页沿用同一笔记和排序。
 
@@ -60,7 +60,7 @@ Only inspect is free. For live calls set ONEFEED_API_KEY through the client secr
 
 Cursor is optional. For inspect pass only operation, e.g. search.
 
-[Setup](https://onefeedapi.com/mcp/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp) · [中文控制台](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp)
+[Setup](https://onefeedapi.com/mcp/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp) · [中文控制台](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&capability=xiaohongshu.notes.search)
 
 **[Claude 读取小红书评论](https://onefeedapi.com/zh/workflows/claude-remote-mcp-xiaohongshu/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-mcp&utm_content=field_note)**
 
